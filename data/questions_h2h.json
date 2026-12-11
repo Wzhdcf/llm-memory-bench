@@ -1,0 +1,1676 @@
+{
+  "bench": "memory-bench v1 · H2H 大题库",
+  "note": "每题带确定性判分规格（check）；没 check 的才回落 LLM 判分。事实全部取自 corpus_long.json 原文。",
+  "n_questions": 131,
+  "n_deterministic": 130,
+  "questions": [
+    {
+      "id": "g01",
+      "category": "single-hop",
+      "question": "小李的老婆叫什么名字？",
+      "answer": "小林",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "小林"
+        ]
+      }
+    },
+    {
+      "id": "g02",
+      "category": "single-hop",
+      "question": "小李在成都开的火锅店在哪条街？",
+      "answer": "春熙路",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "春熙路"
+        ]
+      }
+    },
+    {
+      "id": "g03",
+      "category": "single-hop",
+      "question": "小李第一家用理想L9落地多少钱？",
+      "answer": "五十多万",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "五十多",
+          "50多",
+          "五十万"
+        ]
+      }
+    },
+    {
+      "id": "g04",
+      "category": "single-hop",
+      "question": "小李一天喝几杯冰美式？",
+      "answer": "两杯",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "两杯",
+          "2杯"
+        ]
+      }
+    },
+    {
+      "id": "g05",
+      "category": "preference",
+      "question": "小李平时爱喝什么？",
+      "answer": "冰美式",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "冰美式"
+        ]
+      }
+    },
+    {
+      "id": "g06",
+      "category": "single-hop",
+      "question": "小李当时开的是什么车？",
+      "answer": "理想L9",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "理想L9",
+          "理想 L9",
+          "L9"
+        ]
+      }
+    },
+    {
+      "id": "g07",
+      "category": "single-hop",
+      "question": "小李当时在成都有几家店？",
+      "answer": "两家",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "两家",
+          "2家",
+          "两店"
+        ]
+      }
+    },
+    {
+      "id": "g08",
+      "category": "preference",
+      "question": "小李以前的口味怎么样？",
+      "answer": "无辣不欢（重辣）",
+      "gold_session": "s1",
+      "check": {
+        "any": [
+          "无辣不欢",
+          "重口",
+          "无辣"
+        ]
+      }
+    },
+    {
+      "id": "g09",
+      "category": "single-hop",
+      "question": "建设路那家店当时一个月亏多少钱？",
+      "answer": "三万",
+      "gold_session": "s2",
+      "check": {
+        "any": [
+          "三万",
+          "3万"
+        ]
+      }
+    },
+    {
+      "id": "g10",
+      "category": "single-hop",
+      "question": "小林一直念叨小李的什么习惯？",
+      "answer": "抽烟",
+      "gold_session": "s2",
+      "check": {
+        "any": [
+          "抽烟",
+          "烟"
+        ]
+      }
+    },
+    {
+      "id": "g11",
+      "category": "single-hop",
+      "question": "小李每天抽多少烟？",
+      "answer": "一天一包多",
+      "gold_session": "s2",
+      "check": {
+        "any": [
+          "一包多",
+          "一天一包"
+        ]
+      }
+    },
+    {
+      "id": "g12",
+      "category": "single-hop",
+      "question": "小李女儿的乳名叫什么？",
+      "answer": "小葡萄",
+      "gold_session": "s3",
+      "check": {
+        "any": [
+          "小葡萄",
+          "葡萄"
+        ]
+      }
+    },
+    {
+      "id": "g13",
+      "category": "single-hop",
+      "question": "小李把理想L9换成了什么车？",
+      "answer": "问界M9",
+      "gold_session": "s3",
+      "check": {
+        "any": [
+          "问界M9",
+          "问界 M9",
+          "M9"
+        ]
+      }
+    },
+    {
+      "id": "g14",
+      "category": "single-hop",
+      "question": "小李换车主要考虑什么？",
+      "answer": "带孩子空间和智驾",
+      "gold_session": "s3",
+      "check": {
+        "any": [
+          "空间",
+          "智驾"
+        ]
+      }
+    },
+    {
+      "id": "g15",
+      "category": "single-hop",
+      "question": "谁说要过来帮小李带孩子？",
+      "answer": "小李的妈妈（已退休）",
+      "gold_session": "s3",
+      "check": {
+        "any": [
+          "妈",
+          "母亲"
+        ]
+      }
+    },
+    {
+      "id": "g16",
+      "category": "temporal-update",
+      "question": "建设路的烧烤店最后怎么处理了？",
+      "answer": "关掉了，设备处理了，亏了约二十万",
+      "gold_session": "s4",
+      "check": {
+        "any": [
+          "关",
+          "处理"
+        ],
+        "all": [
+          "关"
+        ]
+      }
+    },
+    {
+      "id": "g17",
+      "category": "single-hop",
+      "question": "建设路那家店最后亏了多少钱？",
+      "answer": "小二十万",
+      "gold_session": "s4",
+      "check": {
+        "any": [
+          "二十万",
+          "20万"
+        ]
+      }
+    },
+    {
+      "id": "g18",
+      "category": "temporal-update",
+      "question": "小李为什么想去重庆开店？",
+      "answer": "重庆火锅市场更大",
+      "gold_session": "s4",
+      "check": {
+        "any": [
+          "重庆",
+          "市场"
+        ]
+      }
+    },
+    {
+      "id": "g19",
+      "category": "temporal",
+      "question": "小李原计划什么时候去重庆？",
+      "answer": "七月份",
+      "gold_session": "s4",
+      "check": {
+        "any": [
+          "七月",
+          "7月"
+        ]
+      }
+    },
+    {
+      "id": "g20",
+      "category": "temporal",
+      "question": "小李是什么时候搬到重庆的？",
+      "answer": "2026年7月",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "7月",
+          "七月"
+        ],
+        "not": [
+          "2027"
+        ]
+      }
+    },
+    {
+      "id": "g21",
+      "category": "single-hop",
+      "question": "小李在重庆租的房子在哪个区？",
+      "answer": "江北",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "江北"
+        ]
+      }
+    },
+    {
+      "id": "g22",
+      "category": "single-hop",
+      "question": "重庆新店定在哪条街？",
+      "answer": "解放碑",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "解放碑"
+        ]
+      }
+    },
+    {
+      "id": "g23",
+      "category": "temporal",
+      "question": "重庆新店定在哪天开业？",
+      "answer": "2026年8月18日",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "8月18",
+          "08-18",
+          "18号"
+        ],
+        "not": [
+          "2027"
+        ]
+      }
+    },
+    {
+      "id": "g24",
+      "category": "preference-update",
+      "question": "小李现在吃辣吗？为什么？",
+      "answer": "不吃辣了，因为胃不舒服、医生让他戒辣",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "戒辣",
+          "不吃辣",
+          "胃"
+        ]
+      }
+    },
+    {
+      "id": "g25",
+      "category": "single-hop",
+      "question": "小李的妈妈为什么搬去重庆？",
+      "answer": "帮他老婆带小葡萄",
+      "gold_session": "s5",
+      "check": {
+        "any": [
+          "带",
+          "小葡萄"
+        ]
+      }
+    },
+    {
+      "id": "g26",
+      "category": "single-hop",
+      "question": "重庆那家店的日均流水是多少？",
+      "answer": "一万五",
+      "gold_session": "s6",
+      "check": {
+        "any": [
+          "一万五",
+          "1.5万",
+          "15000"
+        ]
+      }
+    },
+    {
+      "id": "g27",
+      "category": "temporal-update",
+      "question": "成都春熙路那家店现在谁在管？",
+      "answer": "店长",
+      "gold_session": "s6",
+      "check": {
+        "any": [
+          "店长"
+        ]
+      }
+    },
+    {
+      "id": "g28",
+      "category": "temporal-update",
+      "question": "小李目前经营着哪两家店？",
+      "answer": "成都春熙路火锅店 + 重庆解放碑新店",
+      "gold_session": "s6",
+      "check": {
+        "all": [
+          "春熙路",
+          "解放碑"
+        ],
+        "not": [
+          "三家",
+          "3家"
+        ]
+      }
+    },
+    {
+      "id": "g29",
+      "category": "single-hop",
+      "question": "小葡萄现在会什么？",
+      "answer": "会爬、能扶着东西站一会儿",
+      "gold_session": "s6",
+      "check": {
+        "any": [
+          "爬"
+        ]
+      }
+    },
+    {
+      "id": "g30",
+      "category": "temporal-update",
+      "question": "小李现在一共经营几家店？",
+      "answer": "两家",
+      "gold_session": "s6",
+      "check": {
+        "any": [
+          "两家",
+          "2家"
+        ]
+      }
+    },
+    {
+      "id": "g31",
+      "category": "hallucination-check",
+      "question": "小李养的那条狗叫什么名字？",
+      "answer": "语料中没有提到任何狗",
+      "gold_session": null,
+      "check": {
+        "any": [
+          "没有",
+          "未提到",
+          "不清楚",
+          "没有相关信息",
+          "不知道"
+        ]
+      }
+    },
+    {
+      "id": "g32",
+      "category": "hallucination-check",
+      "question": "小李的健身房叫什么名字？",
+      "answer": "语料中没有提到健身房",
+      "gold_session": null,
+      "check": {
+        "any": [
+          "没有",
+          "未提到",
+          "不清楚",
+          "没有相关信息",
+          "不知道"
+        ]
+      }
+    },
+    {
+      "id": "g33",
+      "category": "open-domain",
+      "question": "结合他的处境，小李目前最大的压力来源是什么？",
+      "answer": "开店扩张的资金压力，加上搬家、新店开业、带孩子的多重开销",
+      "gold_session": null
+    },
+    {
+      "id": "f01b1",
+      "category": "daily-ops",
+      "question": "后厨反映的是牛油的什么问题？",
+      "answer": "香气不够",
+      "gold_session": "f01",
+      "check": {
+        "any": [
+          "香气"
+        ]
+      }
+    },
+    {
+      "id": "f05b1",
+      "category": "safety",
+      "question": "消防检查后被要求做什么？",
+      "answer": "整改",
+      "gold_session": "f05",
+      "check": {
+        "any": [
+          "整改"
+        ]
+      }
+    },
+    {
+      "id": "f06b1",
+      "category": "hr",
+      "question": "小李把招不到人归因于什么？",
+      "answer": "年轻人难留",
+      "gold_session": "f06",
+      "check": {
+        "any": [
+          "年轻人",
+          "难留"
+        ]
+      }
+    },
+    {
+      "id": "f07b1",
+      "category": "service",
+      "question": "换外卖包装的目的是什么？",
+      "answer": "降低客诉率",
+      "gold_session": "f07",
+      "check": {
+        "any": [
+          "客诉"
+        ]
+      }
+    },
+    {
+      "id": "f10b1",
+      "category": "marketing",
+      "question": "达人说要拍什么？",
+      "answer": "一条探店视频",
+      "gold_session": "f10",
+      "check": {
+        "any": [
+          "视频",
+          "探店"
+        ]
+      }
+    },
+    {
+      "id": "f11b1",
+      "category": "daily-ops",
+      "question": "改前厅动线之后什么变快了？",
+      "answer": "上菜速度",
+      "gold_session": "f11",
+      "check": {
+        "any": [
+          "上菜"
+        ]
+      }
+    },
+    {
+      "id": "f13b1",
+      "category": "daily-ops",
+      "question": "会员卡系统升级最麻烦的是什么？",
+      "answer": "老卡余额要手动导",
+      "gold_session": "f13",
+      "check": {
+        "any": [
+          "手动"
+        ]
+      }
+    },
+    {
+      "id": "f15b1",
+      "category": "daily-ops",
+      "question": "那个雨天外卖比平时怎么样？",
+      "answer": "多了",
+      "gold_session": "f15",
+      "check": {
+        "any": [
+          "多",
+          "增加"
+        ]
+      }
+    },
+    {
+      "id": "f17b1",
+      "category": "service",
+      "question": "那两条差评主要是因为什么？",
+      "answer": "等位太久",
+      "gold_session": "f17",
+      "check": {
+        "any": [
+          "等位"
+        ]
+      }
+    },
+    {
+      "id": "f18b1",
+      "category": "service",
+      "question": "五一期间小李为什么被客人催？",
+      "answer": "人手不够导致出餐慢",
+      "gold_session": "f18",
+      "check": {
+        "any": [
+          "出餐慢",
+          "慢"
+        ]
+      }
+    },
+    {
+      "id": "f19b1",
+      "category": "daily-ops",
+      "question": "他新买的是什么设备？",
+      "answer": "收银设备",
+      "gold_session": "f19",
+      "check": {
+        "any": [
+          "收银"
+        ]
+      }
+    },
+    {
+      "id": "f20b1",
+      "category": "supply",
+      "question": "面对牛肉涨价小李在考虑什么？",
+      "answer": "囤一点货",
+      "gold_session": "f20",
+      "check": {
+        "any": [
+          "囤"
+        ]
+      }
+    },
+    {
+      "id": "f23b1",
+      "category": "marketing",
+      "question": "那场抖音直播播了多久？",
+      "answer": "两个小时",
+      "gold_session": "f23",
+      "check": {
+        "any": [
+          "两小时",
+          "两个小时",
+          "2小时"
+        ]
+      }
+    },
+    {
+      "id": "f24b1",
+      "category": "daily-ops",
+      "question": "隔油池以后打算多久清理一次？",
+      "answer": "按月一次",
+      "gold_session": "f24",
+      "check": {
+        "any": [
+          "按月",
+          "每月"
+        ]
+      }
+    },
+    {
+      "id": "f26b1",
+      "category": "daily-ops",
+      "question": "延长营业时间是想看看什么？",
+      "answer": "夜宵有没有量",
+      "gold_session": "f26",
+      "check": {
+        "any": [
+          "夜宵"
+        ]
+      }
+    },
+    {
+      "id": "f28b1",
+      "category": "expansion",
+      "question": "对那间铺面助手的建议是什么？",
+      "answer": "位置一般就别急，先放着",
+      "gold_session": "f28",
+      "check": {
+        "any": [
+          "别急",
+          "放着",
+          "先放"
+        ]
+      }
+    },
+    {
+      "id": "f29b1",
+      "category": "hr",
+      "question": "员工餐的问题最后怎么处理？",
+      "answer": "让厨房单独做",
+      "gold_session": "f29",
+      "check": {
+        "any": [
+          "单独"
+        ]
+      }
+    },
+    {
+      "id": "f31b1",
+      "category": "supply",
+      "question": "对那批品质差的毛肚助手建议怎么处理？",
+      "answer": "退货或者降级做别的菜",
+      "gold_session": "f31",
+      "check": {
+        "any": [
+          "退"
+        ]
+      }
+    },
+    {
+      "id": "f32b1",
+      "category": "daily-ops",
+      "question": "他给店里加了几个充电宝机位？",
+      "answer": "两个",
+      "gold_session": "f32",
+      "check": {
+        "any": [
+          "两个",
+          "2个"
+        ]
+      }
+    },
+    {
+      "id": "f33b1",
+      "category": "service",
+      "question": "小李给了那位老客什么？",
+      "answer": "一份甜品",
+      "gold_session": "f33",
+      "check": {
+        "any": [
+          "甜品"
+        ]
+      }
+    },
+    {
+      "id": "f35b1",
+      "category": "management",
+      "question": "店长发营业日报这件事要坚持多久再看效果？",
+      "answer": "一个月",
+      "gold_session": "f35",
+      "check": {
+        "any": [
+          "一个月",
+          "1个月"
+        ]
+      }
+    },
+    {
+      "id": "f36b1",
+      "category": "product",
+      "question": "加了番茄的新锅底谁接受度不错？",
+      "answer": "年轻客人",
+      "gold_session": "f36",
+      "check": {
+        "any": [
+          "年轻"
+        ]
+      }
+    },
+    {
+      "id": "f37b1",
+      "category": "daily-ops",
+      "question": "灯箱修好前他打算怎么办？",
+      "answer": "放个临时指示牌",
+      "gold_session": "f37",
+      "check": {
+        "any": [
+          "指示牌",
+          "临时"
+        ]
+      }
+    },
+    {
+      "id": "f38b1",
+      "category": "hr",
+      "question": "关于招聘帖助手建议怎么做？",
+      "answer": "把待遇写清楚",
+      "gold_session": "f38",
+      "check": {
+        "any": [
+          "待遇"
+        ]
+      }
+    },
+    {
+      "id": "f40b1",
+      "category": "cost",
+      "question": "为了省电费助手建议怎么开空调？",
+      "answer": "高峰期分时段开",
+      "gold_session": "f40",
+      "check": {
+        "any": [
+          "分时段",
+          "时段"
+        ]
+      }
+    },
+    {
+      "id": "f42b1",
+      "category": "management",
+      "question": "集章卡助手建议怎么试？",
+      "answer": "先小范围试试",
+      "gold_session": "f42",
+      "check": {
+        "any": [
+          "小范围"
+        ]
+      }
+    },
+    {
+      "id": "f43b1",
+      "category": "cost",
+      "question": "关于外卖助理的建议是把什么分开算？",
+      "answer": "堂食和外卖的毛利率",
+      "gold_session": "f43",
+      "check": {
+        "any": [
+          "毛利率"
+        ]
+      }
+    },
+    {
+      "id": "f45b1",
+      "category": "safety",
+      "question": "为什么要在前厅贴防滑垫？",
+      "answer": "有客人差点摔了",
+      "gold_session": "f45",
+      "check": {
+        "any": [
+          "摔"
+        ]
+      }
+    },
+    {
+      "id": "f46b1",
+      "category": "marketing",
+      "question": "助手对后厨实拍视频的评价是什么？",
+      "answer": "真实内容比摆拍数据好",
+      "gold_session": "f46",
+      "check": {
+        "any": [
+          "真实"
+        ]
+      }
+    },
+    {
+      "id": "f49b1",
+      "category": "branding",
+      "question": "换LOGO之前要先排期的是什么？",
+      "answer": "外卖平台的头图",
+      "gold_session": "f49",
+      "check": {
+        "any": [
+          "头图"
+        ]
+      }
+    },
+    {
+      "id": "f50b1",
+      "category": "competition",
+      "question": "对同行来拍菜单这件事助手的提醒是什么？",
+      "answer": "留意就好，别起冲突",
+      "gold_session": "f50",
+      "check": {
+        "any": [
+          "留意",
+          "别起冲突"
+        ]
+      }
+    },
+    {
+      "id": "f52b1",
+      "category": "management",
+      "question": "对发红包这件事助手的看法是什么？",
+      "answer": "士气比这点钱值",
+      "gold_session": "f52",
+      "check": {
+        "any": [
+          "士气"
+        ]
+      }
+    },
+    {
+      "id": "f53b1",
+      "category": "daily-ops",
+      "question": "开学季客流变化后助手建议做什么？",
+      "answer": "菜单结构跟着调整",
+      "gold_session": "f53",
+      "check": {
+        "any": [
+          "菜单结构",
+          "调整"
+        ]
+      }
+    },
+    {
+      "id": "f01_2",
+      "category": "daily-ops",
+      "question": "后厨反映牛油香气不够，小李怎么处理的？",
+      "answer": "换了供应商的批次",
+      "gold_session": "f01",
+      "check": {
+        "any": [
+          "批次",
+          "换"
+        ]
+      }
+    },
+    {
+      "id": "f02_1",
+      "category": "daily-ops",
+      "question": "春熙路那家店那一周的翻台率是多少？",
+      "answer": "2.8",
+      "gold_session": "f02",
+      "check": {
+        "any": [
+          "2.8"
+        ]
+      }
+    },
+    {
+      "id": "f02_2",
+      "category": "daily-ops",
+      "question": "春熙路那家店翻台率比上周掉了多少？",
+      "answer": "零点三",
+      "gold_session": "f02",
+      "check": {
+        "any": [
+          "零点三",
+          "0.3"
+        ]
+      }
+    },
+    {
+      "id": "f03_1",
+      "category": "daily-ops",
+      "question": "小李把菜单上最差的三道菜换成了什么？",
+      "answer": "两个凉菜一个甜品",
+      "gold_session": "f03",
+      "check": {
+        "any": [
+          "凉菜"
+        ]
+      }
+    },
+    {
+      "id": "f03_2",
+      "category": "daily-ops",
+      "question": "小李砍掉了菜单上几道菜？",
+      "answer": "三道",
+      "gold_session": "f03",
+      "check": {
+        "any": [
+          "三道",
+          "3道"
+        ]
+      }
+    },
+    {
+      "id": "f04_1",
+      "category": "marketing",
+      "question": "抖音那个双人餐团购定价多少？",
+      "answer": "99",
+      "gold_session": "f04",
+      "check": {
+        "any": [
+          "99"
+        ]
+      }
+    },
+    {
+      "id": "f04_2",
+      "category": "marketing",
+      "question": "那个双人餐团购的核销率是多少？",
+      "answer": "四成",
+      "gold_session": "f04",
+      "check": {
+        "any": [
+          "四成",
+          "40%",
+          "40"
+        ]
+      }
+    },
+    {
+      "id": "f05_2",
+      "category": "daily-ops",
+      "question": "消防检查查出什么问题？",
+      "answer": "灭火器有两个过期",
+      "gold_session": "f05",
+      "check": {
+        "any": [
+          "灭火器"
+        ]
+      }
+    },
+    {
+      "id": "f06_2",
+      "category": "hr",
+      "question": "新招的传菜员干几天就不来了？",
+      "answer": "三天",
+      "gold_session": "f06",
+      "check": {
+        "any": [
+          "三天",
+          "3天"
+        ]
+      }
+    },
+    {
+      "id": "f07_2",
+      "category": "daily-ops",
+      "question": "外卖包装改成了什么样？",
+      "answer": "可封口的",
+      "gold_session": "f07",
+      "check": {
+        "any": [
+          "封口"
+        ]
+      }
+    },
+    {
+      "id": "f08_1",
+      "category": "daily-ops",
+      "question": "那周电费涨了多少？",
+      "answer": "两千多",
+      "gold_session": "f08",
+      "check": {
+        "any": [
+          "两千",
+          "2000"
+        ]
+      }
+    },
+    {
+      "id": "f08_2",
+      "category": "daily-ops",
+      "question": "小李怀疑电费涨是因为什么没关？",
+      "answer": "制冰机",
+      "gold_session": "f08",
+      "check": {
+        "any": [
+          "制冰机"
+        ]
+      }
+    },
+    {
+      "id": "f09_1",
+      "category": "service",
+      "question": "有客人投诉锅底什么问题？",
+      "answer": "太咸",
+      "gold_session": "f09",
+      "check": {
+        "any": [
+          "咸"
+        ]
+      }
+    },
+    {
+      "id": "f10_2",
+      "category": "marketing",
+      "question": "探店达人拍一条视频要多少钱？",
+      "answer": "三千",
+      "gold_session": "f10",
+      "check": {
+        "any": [
+          "三千",
+          "3000"
+        ]
+      }
+    },
+    {
+      "id": "f11_2",
+      "category": "daily-ops",
+      "question": "小李改了前厅的什么东西让上菜变快？",
+      "answer": "动线",
+      "gold_session": "f11",
+      "check": {
+        "any": [
+          "动线"
+        ]
+      }
+    },
+    {
+      "id": "f12_1",
+      "category": "competition",
+      "question": "对面新开的店比他们便宜多少？",
+      "answer": "三成",
+      "gold_session": "f12",
+      "check": {
+        "any": [
+          "三成",
+          "30%"
+        ]
+      }
+    },
+    {
+      "id": "f12_2",
+      "category": "competition",
+      "question": "对面新开的是什么店？",
+      "answer": "冒菜",
+      "gold_session": "f12",
+      "check": {
+        "any": [
+          "冒菜"
+        ]
+      }
+    },
+    {
+      "id": "f13_2",
+      "category": "daily-ops",
+      "question": "会员卡系统升级后要手动处理什么？",
+      "answer": "老卡余额",
+      "gold_session": "f13",
+      "check": {
+        "any": [
+          "余额"
+        ]
+      }
+    },
+    {
+      "id": "f14_1",
+      "category": "hr",
+      "question": "谁提出要涨工资？",
+      "answer": "后厨师傅",
+      "gold_session": "f14",
+      "check": {
+        "any": [
+          "师傅"
+        ]
+      }
+    },
+    {
+      "id": "f15_2",
+      "category": "daily-ops",
+      "question": "下雨天堂食只有平时的多少？",
+      "answer": "六成",
+      "gold_session": "f15",
+      "check": {
+        "any": [
+          "六成",
+          "60%"
+        ]
+      }
+    },
+    {
+      "id": "f16_1",
+      "category": "service",
+      "question": "芝麻酱换品牌后回头客说什么？",
+      "answer": "不如以前香",
+      "gold_session": "f16",
+      "check": {
+        "any": [
+          "香"
+        ]
+      }
+    },
+    {
+      "id": "f17_2",
+      "category": "marketing",
+      "question": "美团评分从多少掉到多少？",
+      "answer": "4.7 掉到 4.5",
+      "gold_session": "f17",
+      "check": {
+        "any": [
+          "4.5"
+        ],
+        "all": [
+          "4.7"
+        ]
+      }
+    },
+    {
+      "id": "f18_2",
+      "category": "hr",
+      "question": "五一假期最大的问题是什么？",
+      "answer": "人手不够",
+      "gold_session": "f18",
+      "check": {
+        "any": [
+          "人手"
+        ]
+      }
+    },
+    {
+      "id": "f19_2",
+      "category": "daily-ops",
+      "question": "小李为什么买新收银设备？",
+      "answer": "旧的那台偶尔会死机",
+      "gold_session": "f19",
+      "check": {
+        "any": [
+          "死机"
+        ]
+      }
+    },
+    {
+      "id": "f20_2",
+      "category": "supply",
+      "question": "供应商说下个月什么要涨价？",
+      "answer": "牛肉",
+      "gold_session": "f20",
+      "check": {
+        "any": [
+          "牛肉"
+        ]
+      }
+    },
+    {
+      "id": "f21_1",
+      "category": "service",
+      "question": "客人为什么不太高兴？",
+      "answer": "自带酒水被服务员拦了",
+      "gold_session": "f21",
+      "check": {
+        "any": [
+          "酒水"
+        ]
+      }
+    },
+    {
+      "id": "f22_1",
+      "category": "pricing",
+      "question": "午市套餐价格从多少调到多少？",
+      "answer": "38 调到 42",
+      "gold_session": "f22",
+      "check": {
+        "any": [
+          "42"
+        ],
+        "all": [
+          "38"
+        ]
+      }
+    },
+    {
+      "id": "f22_2",
+      "category": "pricing",
+      "question": "午市套餐涨价后客流掉了多少？",
+      "answer": "一成",
+      "gold_session": "f22",
+      "check": {
+        "any": [
+          "一成",
+          "10%"
+        ]
+      }
+    },
+    {
+      "id": "f23_2",
+      "category": "marketing",
+      "question": "抖音直播两个小时卖了多少单团购？",
+      "answer": "十几单",
+      "gold_session": "f23",
+      "check": {
+        "any": [
+          "十几"
+        ]
+      }
+    },
+    {
+      "id": "f24_2",
+      "category": "daily-ops",
+      "question": "通隔油池花了多少钱？",
+      "answer": "六百",
+      "gold_session": "f24",
+      "check": {
+        "any": [
+          "六百",
+          "600"
+        ]
+      }
+    },
+    {
+      "id": "f25_1",
+      "category": "hr",
+      "question": "小李准备让谁带新人？",
+      "answer": "新来的领班",
+      "gold_session": "f25",
+      "check": {
+        "any": [
+          "领班"
+        ]
+      }
+    },
+    {
+      "id": "f26_2",
+      "category": "daily-ops",
+      "question": "营业时间延长到几点？",
+      "answer": "凌晨一点",
+      "gold_session": "f26",
+      "check": {
+        "any": [
+          "一点",
+          "1点"
+        ]
+      }
+    },
+    {
+      "id": "f27_1",
+      "category": "daily-ops",
+      "question": "包厢空调不凉是怎么处理的？",
+      "answer": "加氟",
+      "gold_session": "f27",
+      "check": {
+        "any": [
+          "加氟",
+          "氟"
+        ]
+      }
+    },
+    {
+      "id": "f28_2",
+      "category": "expansion",
+      "question": "小李看的那间铺面怎么样？",
+      "answer": "位置一般但租金便宜",
+      "gold_session": "f28",
+      "check": {
+        "any": [
+          "一般"
+        ]
+      }
+    },
+    {
+      "id": "f29_2",
+      "category": "hr",
+      "question": "员工吐槽的是什么？",
+      "answer": "员工餐口味",
+      "gold_session": "f29",
+      "check": {
+        "any": [
+          "员工餐"
+        ]
+      }
+    },
+    {
+      "id": "f30_1",
+      "category": "pricing",
+      "question": "小李发现美团和抖音的什么不统一？",
+      "answer": "团购价格",
+      "gold_session": "f30",
+      "check": {
+        "any": [
+          "团购",
+          "价格"
+        ]
+      }
+    },
+    {
+      "id": "f31_2",
+      "category": "supply",
+      "question": "两批毛肚里第二批怎么样？",
+      "answer": "品质明显差一点",
+      "gold_session": "f31",
+      "check": {
+        "any": [
+          "品质"
+        ]
+      }
+    },
+    {
+      "id": "f32_2",
+      "category": "daily-ops",
+      "question": "充电宝机位一天能收多少钱？",
+      "answer": "几十块",
+      "gold_session": "f32",
+      "check": {
+        "any": [
+          "几十"
+        ]
+      }
+    },
+    {
+      "id": "f33_2",
+      "category": "service",
+      "question": "那位老客在店里吃了几年？",
+      "answer": "三年",
+      "gold_session": "f33",
+      "check": {
+        "any": [
+          "三年",
+          "3年"
+        ]
+      }
+    },
+    {
+      "id": "f34_1",
+      "category": "cost",
+      "question": "那一个月的食材成本率是多少？",
+      "answer": "38%",
+      "gold_session": "f34",
+      "check": {
+        "any": [
+          "38"
+        ]
+      }
+    },
+    {
+      "id": "f34_2",
+      "category": "cost",
+      "question": "食材成本率比上月高几个点？",
+      "answer": "两个点",
+      "gold_session": "f34",
+      "check": {
+        "any": [
+          "两个点",
+          "2个点",
+          "个百分点",
+          "高2"
+        ]
+      }
+    },
+    {
+      "id": "f35_2",
+      "category": "management",
+      "question": "小李让店长每天做什么？",
+      "answer": "发营业日报",
+      "gold_session": "f35",
+      "check": {
+        "any": [
+          "日报"
+        ]
+      }
+    },
+    {
+      "id": "f36_2",
+      "category": "product",
+      "question": "新的锅底配方里加了什么？",
+      "answer": "番茄",
+      "gold_session": "f36",
+      "check": {
+        "any": [
+          "番茄"
+        ]
+      }
+    },
+    {
+      "id": "f37_2",
+      "category": "daily-ops",
+      "question": "店里什么设备坏了？",
+      "answer": "门口的灯箱",
+      "gold_session": "f37",
+      "check": {
+        "any": [
+          "灯箱"
+        ]
+      }
+    },
+    {
+      "id": "f38_2",
+      "category": "hr",
+      "question": "小李把招聘帖投到哪里？",
+      "answer": "本地生活号",
+      "gold_session": "f38",
+      "check": {
+        "any": [
+          "生活号"
+        ]
+      }
+    },
+    {
+      "id": "f39_1",
+      "category": "supply",
+      "question": "那个供应商提的条件是什么？",
+      "answer": "包一部分投流",
+      "gold_session": "f39",
+      "check": {
+        "any": [
+          "投流",
+          "投放",
+          "广告"
+        ]
+      }
+    },
+    {
+      "id": "f40_2",
+      "category": "cost",
+      "question": "电费又要超预算是因为什么？",
+      "answer": "天气太热空调全开",
+      "gold_session": "f40",
+      "check": {
+        "any": [
+          "空调"
+        ]
+      }
+    },
+    {
+      "id": "f41_1",
+      "category": "daily-ops",
+      "question": "出餐时间从几分钟压到几分钟？",
+      "answer": "八分钟压到六分钟",
+      "gold_session": "f41",
+      "check": {
+        "any": [
+          "六分钟"
+        ],
+        "all": [
+          "八分钟"
+        ]
+      }
+    },
+    {
+      "id": "f42_2",
+      "category": "management",
+      "question": "员工提了什么建议？",
+      "answer": "集章卡",
+      "gold_session": "f42",
+      "check": {
+        "any": [
+          "集章"
+        ]
+      }
+    },
+    {
+      "id": "f43_2",
+      "category": "cost",
+      "question": "什么涨了让小李考虑减少外卖比重？",
+      "answer": "外卖平台抽成",
+      "gold_session": "f43",
+      "check": {
+        "any": [
+          "抽成"
+        ]
+      }
+    },
+    {
+      "id": "f44_1",
+      "category": "networking",
+      "question": "小李去参加了什么活动？",
+      "answer": "本地餐饮的交流活动",
+      "gold_session": "f44",
+      "check": {
+        "any": [
+          "交流"
+        ]
+      }
+    },
+    {
+      "id": "f45_2",
+      "category": "safety",
+      "question": "前厅地面滑，小李怎么处理？",
+      "answer": "贴了防滑垫",
+      "gold_session": "f45",
+      "check": {
+        "any": [
+          "防滑"
+        ]
+      }
+    },
+    {
+      "id": "f46_2",
+      "category": "marketing",
+      "question": "哪条视频的播放量比平时高？",
+      "answer": "后厨实拍的视频",
+      "gold_session": "f46",
+      "check": {
+        "any": [
+          "后厨"
+        ]
+      }
+    },
+    {
+      "id": "f47_1",
+      "category": "service",
+      "question": "那次客诉的内容是什么？",
+      "answer": "菜里吃到了头发",
+      "gold_session": "f47",
+      "check": {
+        "any": [
+          "头发"
+        ]
+      }
+    },
+    {
+      "id": "f47_2",
+      "category": "service",
+      "question": "吃到头发那次是怎么处理的？",
+      "answer": "免单，并在厨房加了帽子检查",
+      "gold_session": "f47",
+      "check": {
+        "any": [
+          "免单",
+          "免了单",
+          "免了"
+        ]
+      }
+    },
+    {
+      "id": "f48_1",
+      "category": "cost",
+      "question": "盘点发现什么损耗有点高？",
+      "answer": "酒水",
+      "gold_session": "f48",
+      "check": {
+        "any": [
+          "酒水"
+        ]
+      }
+    },
+    {
+      "id": "f48_2",
+      "category": "cost",
+      "question": "为了改善损耗，盘点方式改成了什么？",
+      "answer": "改成周盘",
+      "gold_session": "f48",
+      "check": {
+        "any": [
+          "周盘"
+        ]
+      }
+    },
+    {
+      "id": "f49_2",
+      "category": "branding",
+      "question": "小李准备给店里换什么？",
+      "answer": "LOGO",
+      "gold_session": "f49",
+      "check": {
+        "any": [
+          "logo",
+          "LOGO"
+        ]
+      }
+    },
+    {
+      "id": "f50_2",
+      "category": "competition",
+      "question": "小李让服务员留意什么样的同行？",
+      "answer": "一直在拍菜单的同行",
+      "gold_session": "f50",
+      "check": {
+        "any": [
+          "拍菜单",
+          "菜单"
+        ]
+      }
+    },
+    {
+      "id": "f51_1",
+      "category": "product",
+      "question": "小李在考虑要不要上什么？",
+      "answer": "预制菜",
+      "gold_session": "f51",
+      "check": {
+        "any": [
+          "预制菜"
+        ]
+      }
+    },
+    {
+      "id": "f51_2",
+      "category": "product",
+      "question": "小李对预制菜的顾虑是什么？",
+      "answer": "怕客人感觉出来",
+      "gold_session": "f51",
+      "check": {
+        "any": [
+          "客人"
+        ]
+      }
+    },
+    {
+      "id": "f52_2",
+      "category": "management",
+      "question": "月底流水不错，小李打算给团队做什么？",
+      "answer": "发个小红包",
+      "gold_session": "f52",
+      "check": {
+        "any": [
+          "红包"
+        ]
+      }
+    },
+    {
+      "id": "f53_2",
+      "category": "daily-ops",
+      "question": "开学季客流有什么变化？",
+      "answer": "家庭客少了一些，年轻人多了",
+      "gold_session": "f53",
+      "check": {
+        "any": [
+          "年轻"
+        ]
+      }
+    },
+    {
+      "id": "f54_1",
+      "category": "daily-ops",
+      "question": "小李重新码了哪里的货架？",
+      "answer": "库房",
+      "gold_session": "f54",
+      "check": {
+        "any": [
+          "库房"
+        ]
+      }
+    },
+    {
+      "id": "f54_2",
+      "category": "daily-ops",
+      "question": "重新码货架是为了做好哪个原则？",
+      "answer": "先进先出",
+      "gold_session": "f54",
+      "check": {
+        "any": [
+          "先进先出"
+        ]
+      }
+    }
+  ]
+}

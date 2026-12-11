@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+.venvs/
+.hf/
+.stores/
+logs/
+*.log
+.env
+env.txt

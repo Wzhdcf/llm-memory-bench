@@ -1,0 +1,11 @@
+# 核心依赖
+openai>=1.0.0
+requests>=2.31
+
+# 本地嵌入（run_cognee / run_hindsight 的中文口径会用到）
+fastembed>=0.3.0
+
+# 被测系统（按需安装，不装的 run 脚本跑不了）
+# mem0ai>=0.1.0
+# cognee>=0.1.0
+# hindsight-api

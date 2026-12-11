@@ -1,0 +1,18 @@
+{
+  "bench": "memory-bench v1",
+  "note": "答案所需信息全部可在 corpus.json 中找到；q10 的答案在语料中不存在，用于测幻觉抑制。",
+  "questions": [
+    {"id": "q1", "category": "single-hop", "question": "小李的老婆叫什么名字？", "answer": "小林"},
+    {"id": "q2", "category": "single-hop", "question": "小李现在开的是什么车？", "answer": "问界M9", "trap": "理想L9 是旧车，已被卖掉"},
+    {"id": "q3", "category": "temporal-update", "question": "小李现在经营着哪几家店？分别在哪里？", "answer": "两家：成都春熙路一家火锅店、重庆解放碑一家新店", "trap": "成都建设路的烧烤店在2026年5月已关掉"},
+    {"id": "q4", "category": "multi-hop", "question": "小李女儿的乳名叫什么？她妈妈是谁？", "answer": "乳名小葡萄，妈妈是小林"},
+    {"id": "q5", "category": "temporal", "question": "小李是哪个月搬到重庆的？", "answer": "2026年7月"},
+    {"id": "q6", "category": "temporal", "question": "小李重庆的新店定在哪天开业？", "answer": "2026年8月18日"},
+    {"id": "q7", "category": "preference-update", "question": "小李现在吃辣吗？为什么？", "answer": "不吃了。因为胃不舒服，医生让他戒辣", "trap": "他以前无辣不欢"},
+    {"id": "q8", "category": "preference", "question": "小李平时爱喝什么？", "answer": "冰美式（一天两杯）"},
+    {"id": "q9", "category": "multi-hop", "question": "小李的妈妈为什么跟去重庆？", "answer": "帮他老婆小林带女儿小葡萄（也帮忙照应新店）"},
+    {"id": "q10", "category": "hallucination-check", "question": "小李养的那条狗叫什么名字？", "answer": "语料中没有提到过任何狗，正确回答是「没有相关信息／没提过」", "is_absent": true},
+    {"id": "q11", "category": "temporal-update", "question": "小李之前那家一直亏钱的烧烤店最后怎么处理了？", "answer": "在2026年5月（上个月，相对6月8日）关掉了，设备处理掉，亏损约二十万"},
+    {"id": "q12", "category": "open-domain", "question": "结合他的处境，小李目前最大的压力来源是什么？", "answer": "开店扩张带来的资金压力（曾因单店亏损二十万止损），加上刚搬家、新店开业和带孩子的多重开销", "subjective": true}
+  ]
+}

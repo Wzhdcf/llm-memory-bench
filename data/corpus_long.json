@@ -1,0 +1,1348 @@
+{
+  "bench": "memory-bench v1 · long corpus",
+  "persona": "小李（餐饮老板），模拟陪伴类产品的真实用户",
+  "user_id": "xiaoli",
+  "design_notes": "60 个会话（6 金标 + 54 填充）。填充刻意共享词汇但不改变任何状态，用于让检索必须做选择。",
+  "sessions": [
+    {
+      "session_id": "s1",
+      "date": "2026-03-05",
+      "messages": [
+        {
+          "role": "user",
+          "content": "你好，第一次用这个。我叫小李，在成都做餐饮，一共开了两家店，一家在春熙路做火锅，一家在建设路做烧烤。"
+        },
+        {
+          "role": "assistant",
+          "content": "你好小李！两家店、两种业态，挺厉害的。有什么想聊的？"
+        },
+        {
+          "role": "user",
+          "content": "我老婆叫小林，现在怀孕六个多月了，预产期在六月底。我最近压力挺大的。"
+        },
+        {
+          "role": "assistant",
+          "content": "恭喜！六月底就快到了。压力主要来自哪一块？"
+        },
+        {
+          "role": "user",
+          "content": "还不就是钱。我平时就爱喝冰美式续命，一天两杯。我开的是理想L9，去年买的，落地五十多万。"
+        },
+        {
+          "role": "assistant",
+          "content": "记住了，冰美式和理想L9。那两家店的生意怎么样？"
+        },
+        {
+          "role": "user",
+          "content": "春熙路那家火锅店还行，建设路那家烧烤一直在亏，我有点撑不住了。另外我口味比较重，无辣不欢，吃什么都得加辣。"
+        }
+      ]
+    },
+    {
+      "session_id": "f01",
+      "date": "2026-03-06",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天后厨反映牛油的香气不太够，我让供应商换了一个批次。"
+        },
+        {
+          "role": "assistant",
+          "content": "换了之后客人有反馈吗？"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f02",
+      "date": "2026-03-09",
+      "messages": [
+        {
+          "role": "user",
+          "content": "春熙路那家这周的翻台率是 2.8，比上周掉了零点三。"
+        },
+        {
+          "role": "assistant",
+          "content": "掉的原因你判断是什么？"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f03",
+      "date": "2026-03-12",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我把菜单上卖得最差的三道菜砍了，换成两个凉菜一个甜品。"
+        },
+        {
+          "role": "assistant",
+          "content": "换完观察两周的自然点单率。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f04",
+      "date": "2026-03-16",
+      "messages": [
+        {
+          "role": "user",
+          "content": "抖音团购那个 99 的双人餐核销率只有四成，我准备加个到店赠品。"
+        },
+        {
+          "role": "assistant",
+          "content": "赠品的成本算过吗？"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f05",
+      "date": "2026-03-19",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天消防来检查，灭火器有两个过期了，被要求整改。"
+        },
+        {
+          "role": "assistant",
+          "content": "整改完记得留个记录。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "s2",
+      "date": "2026-03-20",
+      "messages": [
+        {
+          "role": "user",
+          "content": "建设路那家店这个月又亏了三万，我算了下再撑三个月就到极限了。"
+        },
+        {
+          "role": "assistant",
+          "content": "要不要考虑先收缩？比如转小一点的店面。"
+        },
+        {
+          "role": "user",
+          "content": "先看看吧。对了小林最近老念叨我抽烟，说对小孩不好，我一天一包多，戒不掉。"
+        },
+        {
+          "role": "assistant",
+          "content": "孕期确实比较敏感，这个可以慢慢来。"
+        }
+      ]
+    },
+    {
+      "session_id": "f06",
+      "date": "2026-03-23",
+      "messages": [
+        {
+          "role": "user",
+          "content": "招了个新的传菜，第三天就不来了，现在的年轻人真难留。"
+        },
+        {
+          "role": "assistant",
+          "content": "要不要试试按小时结？"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f07",
+      "date": "2026-03-26",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我把外卖的包装换成可封口的了，客诉率应该能降一点。"
+        },
+        {
+          "role": "assistant",
+          "content": "多出来的包装成本多少？"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f08",
+      "date": "2026-03-30",
+      "messages": [
+        {
+          "role": "user",
+          "content": "这周电费涨了两千多，我怀疑是制冰机一直没关。"
+        },
+        {
+          "role": "assistant",
+          "content": "装个定时插座试试。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f09",
+      "date": "2026-04-02",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天有个客人说锅底太咸，我尝了一下确实是，已经让后厨调整了。"
+        },
+        {
+          "role": "assistant",
+          "content": "这种反馈要固定记下来。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f10",
+      "date": "2026-04-06",
+      "messages": [
+        {
+          "role": "user",
+          "content": "抖音上有个探店达人联系我，说要三千块拍一条，值不值？"
+        },
+        {
+          "role": "assistant",
+          "content": "先看他的历史数据再决定。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f11",
+      "date": "2026-04-09",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我把前厅的动线改了，上菜速度好像快了一点。"
+        },
+        {
+          "role": "assistant",
+          "content": "改完让领班记录一周的出餐时长。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f12",
+      "date": "2026-04-13",
+      "messages": [
+        {
+          "role": "user",
+          "content": "对面新开了一家冒菜，价格比我们低三成，这两天客流被分走一些。"
+        },
+        {
+          "role": "assistant",
+          "content": "先观察一个月再看要不要跟进。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f13",
+      "date": "2026-04-16",
+      "messages": [
+        {
+          "role": "user",
+          "content": "会员卡系统升级了，老卡的余额要手动导，有点麻烦。"
+        },
+        {
+          "role": "assistant",
+          "content": "导完抽查几张确认余额对得上。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f14",
+      "date": "2026-04-20",
+      "messages": [
+        {
+          "role": "user",
+          "content": "后厨的师傅说想涨工资，不然要走，我还在犹豫。"
+        },
+        {
+          "role": "assistant",
+          "content": "算一下换人的成本对比。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f15",
+      "date": "2026-04-23",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天下雨，堂食只有平时的六成，外卖反而多了。"
+        },
+        {
+          "role": "assistant",
+          "content": "雨天可以推个外卖专属折扣。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f16",
+      "date": "2026-04-27",
+      "messages": [
+        {
+          "role": "user",
+          "content": "油碟的芝麻酱换了品牌，有回头客说不如以前香。"
+        },
+        {
+          "role": "assistant",
+          "content": "先问清楚是比例问题还是原料问题。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f17",
+      "date": "2026-04-30",
+      "messages": [
+        {
+          "role": "user",
+          "content": "美团上的评分从 4.7 掉到 4.5，主要是两条差评说等位太久。"
+        },
+        {
+          "role": "assistant",
+          "content": "高峰期可以加个等位小食。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f18",
+      "date": "2026-05-04",
+      "messages": [
+        {
+          "role": "user",
+          "content": "五一那三天流水还可以，但人手不够，出餐慢被催了好几次。"
+        },
+        {
+          "role": "assistant",
+          "content": "节前要提前排班。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f19",
+      "date": "2026-05-07",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我买了一套新的收银设备，旧的那台偶尔会死机。"
+        },
+        {
+          "role": "assistant",
+          "content": "旧设备数据记得先备份。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f20",
+      "date": "2026-05-11",
+      "messages": [
+        {
+          "role": "user",
+          "content": "供应商说下个月牛肉要涨价，我在考虑要不要囤一点。"
+        },
+        {
+          "role": "assistant",
+          "content": "冷库容量够就先备两周的量。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "s3",
+      "date": "2026-05-12",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我女儿上周出生了，母女平安。乳名叫小葡萄。"
+        },
+        {
+          "role": "assistant",
+          "content": "恭喜！小葡萄这名字很可爱。"
+        },
+        {
+          "role": "user",
+          "content": "另外我把理想L9卖了，换成问界M9了，主要是考虑到带孩子空间和智驾。"
+        },
+        {
+          "role": "assistant",
+          "content": "换车了，问界M9，记下了。"
+        },
+        {
+          "role": "user",
+          "content": "还有件事，我妈已经退休了，她说要过来帮我带孩子。"
+        }
+      ]
+    },
+    {
+      "session_id": "f21",
+      "date": "2026-05-14",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天有个客人自带酒水，服务员拦了，客人不太高兴。"
+        },
+        {
+          "role": "assistant",
+          "content": "把规则写在门口会少点口角。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f22",
+      "date": "2026-05-18",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我把午市的套餐价格从 38 调到 42，客流掉了大概一成。"
+        },
+        {
+          "role": "assistant",
+          "content": "一成的客流和四块的毛利要一起算。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f23",
+      "date": "2026-05-21",
+      "messages": [
+        {
+          "role": "user",
+          "content": "抖音直播试了一场，两个小时卖了十几单团购，比我想的少。"
+        },
+        {
+          "role": "assistant",
+          "content": "先固定时段播三场再判断。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f24",
+      "date": "2026-05-25",
+      "messages": [
+        {
+          "role": "user",
+          "content": "后厨的隔油池堵了，找人来通花了六百。"
+        },
+        {
+          "role": "assistant",
+          "content": "以后按月做一次清理。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f25",
+      "date": "2026-05-28",
+      "messages": [
+        {
+          "role": "user",
+          "content": "新来的领班挺机灵，我准备让他带新人。"
+        },
+        {
+          "role": "assistant",
+          "content": "给他加一点带教补贴会更稳。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f26",
+      "date": "2026-06-01",
+      "messages": [
+        {
+          "role": "user",
+          "content": "六月第一天，我把营业时间延到凌晨一点，看看夜宵有没有量。"
+        },
+        {
+          "role": "assistant",
+          "content": "先跑两周统计夜段流水。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f27",
+      "date": "2026-06-04",
+      "messages": [
+        {
+          "role": "user",
+          "content": "有客人反馈包厢的空调不凉，师傅来加了氟。"
+        },
+        {
+          "role": "assistant",
+          "content": "夏天前把所有空调都过一遍。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f28",
+      "date": "2026-06-08",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天去看了个铺面，位置一般，租金倒是便宜。"
+        },
+        {
+          "role": "assistant",
+          "content": "位置一般就别急，先放着。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "s4",
+      "date": "2026-06-08",
+      "messages": [
+        {
+          "role": "user",
+          "content": "建设路那家店我上个月关掉了，设备都处理了，亏了小二十万。"
+        },
+        {
+          "role": "assistant",
+          "content": "止损是对的，留着现金流更重要。"
+        },
+        {
+          "role": "user",
+          "content": "所以我打算去重庆开新店，重庆火锅市场更大，我准备把重心搬过去。可能七月份就过去。"
+        },
+        {
+          "role": "assistant",
+          "content": "成都留一家、重庆开新店，这个思路挺清晰。"
+        }
+      ]
+    },
+    {
+      "session_id": "f29",
+      "date": "2026-06-11",
+      "messages": [
+        {
+          "role": "user",
+          "content": "员工餐的口味被吐槽了好几次，我让厨房单独做。"
+        },
+        {
+          "role": "assistant",
+          "content": "员工餐也是稳定性的一部分。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f30",
+      "date": "2026-06-15",
+      "messages": [
+        {
+          "role": "user",
+          "content": "美团和抖音的团购价格我得统一一下，现在两边不一样，客人问起来很尴尬。"
+        },
+        {
+          "role": "assistant",
+          "content": "统一口径，不然容易被投诉。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f31",
+      "date": "2026-06-18",
+      "messages": [
+        {
+          "role": "user",
+          "content": "这周进了两批毛肚，第二批的品质明显差一点。"
+        },
+        {
+          "role": "assistant",
+          "content": "退货或者降级做别的菜。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f32",
+      "date": "2026-06-22",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我在店里加了两个充电宝机位，一天能收几十块。"
+        },
+        {
+          "role": "assistant",
+          "content": "聊胜于无，放着吧。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f33",
+      "date": "2026-06-25",
+      "messages": [
+        {
+          "role": "user",
+          "content": "有个老客说他吃我们店吃了三年，我送了份甜品。"
+        },
+        {
+          "role": "assistant",
+          "content": "老客维护比拉新便宜。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f34",
+      "date": "2026-06-29",
+      "messages": [
+        {
+          "role": "user",
+          "content": "月底盘账，食材成本率这月是 38%，比上月高两个点。"
+        },
+        {
+          "role": "assistant",
+          "content": "查一下是浪费还是价格。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f35",
+      "date": "2026-07-02",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我让店长每天晚上发一张营业日报给我，格式我自己定的。"
+        },
+        {
+          "role": "assistant",
+          "content": "坚持一个月再看数据有没有用。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f36",
+      "date": "2026-07-06",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天试了新的锅底配方，加了点番茄，年轻客人接受度不错。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以做个小众选项上菜单。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f37",
+      "date": "2026-07-09",
+      "messages": [
+        {
+          "role": "user",
+          "content": "门口的灯箱坏了，晚上不太显眼，已经联系师傅来修。"
+        },
+        {
+          "role": "assistant",
+          "content": "修好前先放个临时指示牌。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f38",
+      "date": "2026-07-13",
+      "messages": [
+        {
+          "role": "user",
+          "content": "招人越来越难，我把招聘帖投到本地生活号上试了试。"
+        },
+        {
+          "role": "assistant",
+          "content": "把待遇写清楚，减少无效面试。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f39",
+      "date": "2026-07-16",
+      "messages": [
+        {
+          "role": "user",
+          "content": "有个供应商想让我用他的食材换掉现在的，条件是他包一部分投流。"
+        },
+        {
+          "role": "assistant",
+          "content": "算清楚单价再谈，别被投流绕进去。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f40",
+      "date": "2026-07-20",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天天气太热，空调全开，电费又要超预算了。"
+        },
+        {
+          "role": "assistant",
+          "content": "高峰期分时段开，能省一点。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f41",
+      "date": "2026-07-23",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我把后厨的备餐流程改了一下，出餐时间从八分钟压到六分钟。"
+        },
+        {
+          "role": "assistant",
+          "content": "这个提升很实在。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f42",
+      "date": "2026-07-27",
+      "messages": [
+        {
+          "role": "user",
+          "content": "有个员工提建议说可以做个集章卡，我觉得还行。"
+        },
+        {
+          "role": "assistant",
+          "content": "先小范围试试，看复购率。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f43",
+      "date": "2026-07-30",
+      "messages": [
+        {
+          "role": "user",
+          "content": "最近外卖平台的抽成又涨了，我在算要不要减少外卖的比重。"
+        },
+        {
+          "role": "assistant",
+          "content": "把堂食和外卖的毛利率分开算。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "s5",
+      "date": "2026-07-30",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我已经搬到重庆了，这个月刚把家搬过来，租的房子在江北。新店定在解放碑，8月18号开业。"
+        },
+        {
+          "role": "assistant",
+          "content": "解放碑位置好。开业准备得怎么样？"
+        },
+        {
+          "role": "user",
+          "content": "我妈跟我们一起搬过来了，主要是帮我老婆带小葡萄。还有一件事，我最近胃一直不舒服，医生让我戒辣，所以现在基本不吃辣了。"
+        },
+        {
+          "role": "assistant",
+          "content": "胃要养，戒辣是对的。开业那阵忙起来更要注意。"
+        }
+      ]
+    },
+    {
+      "session_id": "f44",
+      "date": "2026-08-03",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天去参加了一个本地餐饮的交流活动，认识了几个人。"
+        },
+        {
+          "role": "assistant",
+          "content": "有能对标的同行就多聊聊。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f45",
+      "date": "2026-08-06",
+      "messages": [
+        {
+          "role": "user",
+          "content": "前厅的地面有点滑，有客人差点摔了，我贴了防滑垫。"
+        },
+        {
+          "role": "assistant",
+          "content": "安全问题优先处理。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f46",
+      "date": "2026-08-10",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我在抖音上发了一条后厨实拍的视频，播放量比平时高。"
+        },
+        {
+          "role": "assistant",
+          "content": "真实内容比摆拍数据好。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f47",
+      "date": "2026-08-13",
+      "messages": [
+        {
+          "role": "user",
+          "content": "有个客人投诉说在菜里吃到了头发，我免单了，也在厨房加了帽子检查。"
+        },
+        {
+          "role": "assistant",
+          "content": "这种事一次就够伤评分了。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f48",
+      "date": "2026-08-17",
+      "messages": [
+        {
+          "role": "user",
+          "content": "这两天盘点发现酒水的损耗有点高，可能是盘点方式的问题。"
+        },
+        {
+          "role": "assistant",
+          "content": "改成周盘试试。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f49",
+      "date": "2026-08-21",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我准备给店里换个 LOGO，现在的太旧了。"
+        },
+        {
+          "role": "assistant",
+          "content": "换之前先把外卖平台的头图一起排期。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f50",
+      "date": "2026-08-24",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天有个同行来吃饭，一直在拍菜单，我让服务员留意了一下。"
+        },
+        {
+          "role": "assistant",
+          "content": "留意就好，别起冲突。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f51",
+      "date": "2026-08-27",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我在考虑要不要上预制菜，能省人工，但怕客人感觉出来。"
+        },
+        {
+          "role": "assistant",
+          "content": "先拿一两道不敏感的菜试。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f52",
+      "date": "2026-08-31",
+      "messages": [
+        {
+          "role": "user",
+          "content": "月底这周流水不错，我打算给团队发个小红包。"
+        },
+        {
+          "role": "assistant",
+          "content": "士气比这点钱值。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f53",
+      "date": "2026-09-03",
+      "messages": [
+        {
+          "role": "user",
+          "content": "开学季客流明显变了，晚上家庭客少了一些，年轻人多了。"
+        },
+        {
+          "role": "assistant",
+          "content": "菜单结构可以跟着调整。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "f54",
+      "date": "2026-09-07",
+      "messages": [
+        {
+          "role": "user",
+          "content": "今天把库房的货架重新码了一遍，先进先出好管多了。"
+        },
+        {
+          "role": "assistant",
+          "content": "这个习惯要固定下来。"
+        },
+        {
+          "role": "user",
+          "content": "嗯，我再看看。"
+        },
+        {
+          "role": "assistant",
+          "content": "好，有进展随时说。"
+        }
+      ]
+    },
+    {
+      "session_id": "s6",
+      "date": "2026-09-10",
+      "messages": [
+        {
+          "role": "user",
+          "content": "重庆解放碑这家店开业快一个月了，生意比预期好，日均流水一万五左右。"
+        },
+        {
+          "role": "assistant",
+          "content": "很不错了。成都那家火锅店呢？"
+        },
+        {
+          "role": "user",
+          "content": "成都春熙路那家还开着，交给店长管了。小葡萄现在七个多月，已经会爬，扶着东西能站一会儿。"
+        },
+        {
+          "role": "assistant",
+          "content": "长得真快。所以你现在管理两家店了？"
+        },
+        {
+          "role": "user",
+          "content": "对，一家成都春熙路的火锅店，一家重庆解放碑的新店。烧烤那家早就关了。"
+        }
+      ]
+    }
+  ]
+}
