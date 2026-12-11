@@ -38,6 +38,7 @@
 | `out/` | 逐题结果与汇总报告 |
 | `FINDINGS.md` | 完整实测报告，含成本与逐题分析 |
 | `decisions/` | 选型过程中的三条决策记录 |
+| `tools/md2docx/` | 顺手放在一起的小工具：Markdown 按中文排版规范转 docx |
 
 ## 复现
 
